@@ -9,7 +9,7 @@
 
 ---
 
-### 🙋 Whoami
+### 🙋 Who am I
 
 Recently graduated in Computer Science Engineering, specialising in Cloud Computing, Full-Stack Web
 Development, and AI/ML. I love building end-to-end solutions — from React.js/Node.js frontends and
